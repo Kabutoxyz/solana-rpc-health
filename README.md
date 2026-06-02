@@ -1,0 +1,1 @@
+# solana-rpc-health\n\nMonitor Solana RPC endpoints for latency, uptime, and slot progress\n\n## Usage\n```bash\npython main.py\n```
